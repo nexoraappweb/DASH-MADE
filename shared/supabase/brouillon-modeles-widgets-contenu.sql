@@ -1,0 +1,52 @@
+-- DASHMADE — BROUILLON : contenu de public.modeles_widgets (généré depuis shared/modeles-widgets.json).
+-- ⚠️  NON EXÉCUTÉ. À lancer seulement après brouillon-modeles-widgets.sql, dans le SQL Editor de VOTRE projet.
+-- Rejouable : un modèle existant est mis à jour, aucun n'est supprimé.
+begin;
+insert into public.modeles_widgets (id, nom, univers, resume, palette, decor, typo, titre, sous_titre, horloge, style_photo, widget_conseille, photo_conseillee, creation_boutique, visible, position) values
+  ('noel-sapin-dore', 'Sapin doré', 'noel', 'Rouge profond, or et guirlande lumineuse.', '{"fond_haut":"#7A0F1E","fond_bas":"#2B0509","surface":"#FFFFFF1F","texte":"#FFF6E5","accent":"#F2C14E"}'::jsonb, 'guirlande', 'serif', 'Joyeux Noël', '', 'numerique', 'pleine', 'horloge', false, null, true, 0),
+  ('noel-nuit', 'Nuit de Noël', 'noel', 'Bleu nuit, étoiles et cadran doré.', '{"fond_haut":"#0B1B3F","fond_bas":"#050B1E","surface":"#FFFFFF1A","texte":"#F4F7FF","accent":"#F7D774"}'::jsonb, 'etoiles', 'serif', 'Nuit de Noël', '', 'cadran', 'pleine', 'horloge', false, null, true, 1),
+  ('noel-sucre-orge', 'Sucre d''orge', 'noel', 'Rayures rouges et blanches, très gourmand.', '{"fond_haut":"#FFF4F2","fond_bas":"#FFD9D4","surface":"#7A0F1E14","texte":"#7A0F1E","accent":"#D7263D"}'::jsonb, 'sucre_orge', 'arrondie', 'Bientôt Noël', '', 'numerique', 'pleine', 'calendrier', false, null, true, 2),
+  ('noel-famille', 'Noël en famille', 'noel', 'Votre photo de famille sous la neige.', '{"fond_haut":"#3A0A12","fond_bas":"#12060A","surface":"#FFFFFF1F","texte":"#FFFFFF","accent":"#F2C14E"}'::jsonb, 'neige', 'serif', 'Noël en famille', '', 'numerique', 'pleine', 'photo', true, null, true, 3),
+  ('noel-foret', 'Forêt de sapins', 'noel', 'Vert sapin, rouge baie et flocons.', '{"fond_haut":"#0F3D2E","fond_bas":"#06201A","surface":"#FFFFFF1A","texte":"#F1FAEE","accent":"#E63946"}'::jsonb, 'neige', 'arrondie', 'Saison des fêtes', '', 'numerique', 'pleine', 'meteo', false, null, true, 4),
+  ('hiver-flocons', 'Flocons', 'hiver', 'Bleu glacier et flocons blancs.', '{"fond_haut":"#CFE6FF","fond_bas":"#7FB2F0","surface":"#FFFFFF59","texte":"#0B2545","accent":"#FFFFFF"}'::jsonb, 'neige', 'arrondie', 'Il neige', '', 'numerique', 'pleine', 'horloge', false, null, true, 5),
+  ('hiver-montagne', 'Montagne enneigée', 'hiver', 'Sommets blancs sous un ciel d''hiver.', '{"fond_haut":"#23395B","fond_bas":"#5E7A99","surface":"#FFFFFF26","texte":"#FFFFFF","accent":"#E8F1FF"}'::jsonb, 'collines', 'systeme', '', '', 'empilee', 'pleine', 'meteo', false, null, true, 6),
+  ('hiver-aurore', 'Aurore boréale', 'hiver', 'Nuit polaire et voiles verts lumineux.', '{"fond_haut":"#061A2B","fond_bas":"#0E3B43","surface":"#FFFFFF1A","texte":"#EFFFFB","accent":"#6EF3C5"}'::jsonb, 'aurore', 'etroite', '', '', 'cadran', 'pleine', 'horloge', false, null, true, 7),
+  ('hiver-chocolat', 'Chocolat chaud', 'hiver', 'Brun cacao, crème et flocons.', '{"fond_haut":"#4B2E2A","fond_bas":"#2A1715","surface":"#FFF3E61F","texte":"#FFF3E6","accent":"#E9B872"}'::jsonb, 'neige', 'serif', 'Douceur d''hiver', '', 'numerique', 'pleine', 'calendrier', false, null, true, 8),
+  ('perso-portrait', 'Portrait', 'personnages', 'Votre personnage dans un médaillon.', '{"fond_haut":"#FFE8D6","fond_bas":"#FFC8A8","surface":"#4A251114","texte":"#4A2511","accent":"#E2725B"}'::jsonb, 'paillettes', 'arrondie', 'Mon héros', '', 'numerique', 'rond', 'photo', true, null, true, 9),
+  ('perso-polaroid', 'Polaroïd', 'personnages', 'Un souvenir encadré, façon photo instantanée.', '{"fond_haut":"#F5F1E8","fond_bas":"#E6DDCB","surface":"#2F2A2414","texte":"#2F2A24","accent":"#C0392B"}'::jsonb, 'aucun', 'mono', 'Souvenir', '', 'numerique', 'cadre', 'photo', true, null, true, 10),
+  ('perso-duo', 'Duo étoilé', 'personnages', 'Médaillon sur fond de nuit étoilée.', '{"fond_haut":"#2E1A47","fond_bas":"#120A1F","surface":"#FFFFFF1A","texte":"#FFFFFF","accent":"#FFB4D2"}'::jsonb, 'etoiles', 'arrondie', '', '', 'numerique', 'rond', 'photo', true, null, true, 11),
+  ('fond-plein', 'Photo plein cadre', 'fonds', 'Votre photo sur tout le widget.', '{"fond_haut":"#111111","fond_bas":"#000000","surface":"#0000004D","texte":"#FFFFFF","accent":"#FFFFFF"}'::jsonb, 'aucun', 'systeme', '', '', 'numerique', 'pleine', 'photo', true, null, true, 12),
+  ('fond-carte', 'Carte photo', 'fonds', 'Votre photo en carte arrondie.', '{"fond_haut":"#2C2C2E","fond_bas":"#1C1C1E","surface":"#FFFFFF1A","texte":"#FFFFFF","accent":"#0A84FF"}'::jsonb, 'aucun', 'systeme', '', '', 'numerique', 'cadre', 'photo', true, null, true, 13),
+  ('horloge-neon', 'Néon', 'horloges', 'Chiffres lumineux sur fond violet profond.', '{"fond_haut":"#1A0033","fond_bas":"#0A0014","surface":"#FFFFFF14","texte":"#FFFFFF","accent":"#FF2BD6"}'::jsonb, 'neon', 'etroite', '', '', 'numerique', 'pleine', 'horloge', false, null, true, 14),
+  ('horloge-retro', 'Rétro', 'horloges', 'Tuiles façon horloge à palettes.', '{"fond_haut":"#2D2D2D","fond_bas":"#1B1B1B","surface":"#FFFFFF14","texte":"#F5E6C8","accent":"#FF9F1C"}'::jsonb, 'aucun', 'mono', '', '', 'tuiles', 'pleine', 'horloge', false, null, true, 15),
+  ('horloge-cadran', 'Cadran lumineux', 'horloges', 'Anneau des minutes et heure au centre.', '{"fond_haut":"#1F3A6E","fond_bas":"#0E1A33","surface":"#FFFFFF1A","texte":"#FFFFFF","accent":"#8FB3FF"}'::jsonb, 'aucun', 'arrondie', '', '', 'cadran', 'pleine', 'horloge', false, null, true, 16),
+  ('horloge-grand', 'Grand format', 'horloges', 'Heures et minutes empilées, très lisibles.', '{"fond_haut":"#F4F1EA","fond_bas":"#E3DCCD","surface":"#1D1A1612","texte":"#1D1A16","accent":"#B5651D"}'::jsonb, 'aucun', 'serif', '', '', 'empilee', 'pleine', 'horloge', false, null, true, 17),
+  ('cal-agenda', 'Agenda du jour', 'calendriers', 'Fond clair, date et prochains rendez-vous.', '{"fond_haut":"#FFFFFF","fond_bas":"#EEF2F8","surface":"#11182710","texte":"#111827","accent":"#E11D48"}'::jsonb, 'aucun', 'systeme', '', '', 'numerique', 'pleine', 'calendrier', false, null, true, 18),
+  ('cal-nuit', 'Agenda de nuit', 'calendriers', 'Version sombre, agréable en conduite de nuit.', '{"fond_haut":"#111827","fond_bas":"#030712","surface":"#FFFFFF14","texte":"#F9FAFB","accent":"#F59E0B"}'::jsonb, 'aucun', 'systeme', '', '', 'numerique', 'pleine', 'calendrier', false, null, true, 19),
+  ('meteo-ciel', 'Ciel clair', 'meteo', 'Bleu ciel et soleil doré.', '{"fond_haut":"#2F80D6","fond_bas":"#1E63C6","surface":"#FFFFFF26","texte":"#FFFFFF","accent":"#FFE27A"}'::jsonb, 'aucun', 'arrondie', '', '', 'numerique', 'pleine', 'meteo', false, null, true, 20),
+  ('meteo-saison', 'Météo de saison', 'meteo', 'Ardoise et flocons, pour l''hiver.', '{"fond_haut":"#34495E","fond_bas":"#1C2833","surface":"#FFFFFF1A","texte":"#FFFFFF","accent":"#A3E4D7"}'::jsonb, 'neige', 'arrondie', '', '', 'numerique', 'pleine', 'meteo', false, null, true, 21),
+  ('boutique-epure', 'Épure', 'boutique', 'Un ensemble clair et aéré, pensé pour la lisibilité.', '{"fond_haut":"#E3E9F4","fond_bas":"#FBFCFE","surface":"#0E1A3312","texte":"#0E1A33","accent":"#2F5BFF"}'::jsonb, 'aucun', 'systeme', '', '', 'numerique', 'pleine', 'horloge', false, 'epure', true, 22),
+  ('boutique-nuit-profonde', 'Nuit Profonde', 'boutique', 'Bleu nuit et touches menthe, agréable de nuit.', '{"fond_haut":"#1F2A4D","fond_bas":"#0B1020","surface":"#FFFFFF14","texte":"#FFFFFF","accent":"#7CF0C8"}'::jsonb, 'etoiles', 'arrondie', '', '', 'cadran', 'pleine', 'horloge', false, 'nuit-profonde', true, 23),
+  ('boutique-cuivre-ardoise', 'Cuivre & Ardoise', 'boutique', 'Une palette chaude, sobre et raffinée.', '{"fond_haut":"#6A5844","fond_bas":"#2B2622","surface":"#FFF0DC1C","texte":"#FFF6EA","accent":"#E8C89A"}'::jsonb, 'aucun', 'serif', '', '', 'numerique', 'pleine', 'calendrier', false, 'cuivre-ardoise', true, 24),
+  ('boutique-circuit', 'Circuit', 'boutique', 'Rouge vif sur graphite, dynamique et net.', '{"fond_haut":"#5A1220","fond_bas":"#141B24","surface":"#FFFFFF17","texte":"#FFFFFF","accent":"#FF3B4E"}'::jsonb, 'aucun', 'etroite', '', '', 'tuiles', 'pleine', 'horloge', false, 'circuit', true, 25),
+  ('boutique-prisme', 'Prisme', 'boutique', 'Dégradés lumineux pour une ambiance joyeuse.', '{"fond_haut":"#D9573A","fond_bas":"#6A5CFF","surface":"#FFFFFF33","texte":"#FFFFFF","accent":"#FFE66D"}'::jsonb, 'paillettes', 'arrondie', '', '', 'numerique', 'pleine', 'meteo', false, 'prisme', true, 26),
+  ('boutique-signature', 'Signature', 'boutique', 'Notre ensemble le plus soigné, finitions détaillées.', '{"fond_haut":"#2F5BFF","fond_bas":"#0E1A33","surface":"#FFFFFF1F","texte":"#FFFFFF","accent":"#BFD0FF"}'::jsonb, 'aucun', 'serif', '', '', 'empilee', 'pleine', 'horloge', false, 'signature', true, 27),
+  ('boutique-brume', 'Brume', 'boutique', 'Gris-bleu doux, très discret.', '{"fond_haut":"#FBFCFE","fond_bas":"#E3E9F4","surface":"#0E1A3312","texte":"#22324D","accent":"#5B7DB1"}'::jsonb, 'neige', 'systeme', '', '', 'numerique', 'pleine', 'calendrier', false, 'brume', true, 28),
+  ('boutique-neon-doux', 'Néon Doux', 'boutique', 'Contrastes nets et accents lumineux modérés.', '{"fond_haut":"#1F2A4D","fond_bas":"#0B1020","surface":"#FFFFFF14","texte":"#FFFFFF","accent":"#7CF0C8"}'::jsonb, 'neon', 'etroite', '', '', 'numerique', 'pleine', 'horloge', false, 'neon-doux', true, 29)
+on conflict (id) do update set
+  nom = excluded.nom,
+  univers = excluded.univers,
+  resume = excluded.resume,
+  palette = excluded.palette,
+  decor = excluded.decor,
+  typo = excluded.typo,
+  titre = excluded.titre,
+  sous_titre = excluded.sous_titre,
+  horloge = excluded.horloge,
+  style_photo = excluded.style_photo,
+  widget_conseille = excluded.widget_conseille,
+  photo_conseillee = excluded.photo_conseillee,
+  creation_boutique = excluded.creation_boutique,
+  visible = excluded.visible,
+  position = excluded.position;
+commit;

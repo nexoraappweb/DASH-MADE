@@ -1,0 +1,604 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2A24F9FCC2EF29ECE689E6A2 /* DashmadeKit in Frameworks */ = {isa = PBXBuildFile; productRef = CC7ED1CE9E525F0EC4D2A5D5 /* DashmadeKit */; };
+		2EDB872794F9541085E4E082 /* DashmadeKit in Frameworks */ = {isa = PBXBuildFile; productRef = 36FD31C8D07E36050EC0B59E /* DashmadeKit */; };
+		33AEBED9C4277B6F3599AF38 /* DashmadeUI in Frameworks */ = {isa = PBXBuildFile; productRef = 8B4D8C9016D75CF2F6664BE0 /* DashmadeUI */; };
+		51A2E9C101AAC80D4B5DDBC5 /* DashmadeUI in Frameworks */ = {isa = PBXBuildFile; productRef = F149609165479E8545602669 /* DashmadeUI */; };
+		B24FCF4BB60F106AEB2222AE /* DashmadeKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1A59F3392A2F628DF3E3199E /* DashmadeKit */; };
+		DB55E6B9688620C63B867CFA /* DashmadeUI in Frameworks */ = {isa = PBXBuildFile; productRef = A8276AE3285E07D41A306D74 /* DashmadeUI */; };
+		4F8B471ED8FA7C0F59320918 /* DashmadeWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2A6C1E939E740DA700A5169D /* DashmadeWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		19AE1219BDACD3B14C29B54F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A0DA5929508B1DB019C7261A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7AA9F96DD221DB4BB0CD860;
+			remoteInfo = DashmadeWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		087B01BF3082FA39B8B5D5ED /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				4F8B471ED8FA7C0F59320918 /* DashmadeWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		AA6F5BA3534C2939AB8E105B /* DashmadeApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DashmadeApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A6C1E939E740DA700A5169D /* DashmadeWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DashmadeWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7241C330546AE2D54CBCB870 /* DashmadeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DashmadeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF15152D59EB69954610A4EE /* Dashmade.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Dashmade.xcconfig; sourceTree = "<group>"; };
+		6CFAA0FEAE0566B7CD3FBDB5 /* DashmadeApp-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "DashmadeApp-Info.plist"; sourceTree = "<group>"; };
+		FD024D4C347498BFD38183B9 /* Widgets-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Widgets-Info.plist"; sourceTree = "<group>"; };
+		357B7D3F52A8933C2A31DD8E /* DashmadeApp-meteo-OUI.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "DashmadeApp-meteo-OUI.entitlements"; sourceTree = "<group>"; };
+		C15894E2F926A715FCD4C30A /* DashmadeApp-meteo-NON.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "DashmadeApp-meteo-NON.entitlements"; sourceTree = "<group>"; };
+		0B65FF76A9626E6652FACEAD /* Widgets-meteo-OUI.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Widgets-meteo-OUI.entitlements"; sourceTree = "<group>"; };
+		EDD4E5ED6CD367B0CD7B2A18 /* Widgets-meteo-NON.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Widgets-meteo-NON.entitlements"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		EEF96A40C3FE742AE8008066 /* DashmadeApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DashmadeApp;
+			sourceTree = "<group>";
+		};
+		B08664BF0E0F5341E49C11B4 /* DashmadeTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DashmadeTests;
+			sourceTree = "<group>";
+		};
+		B103DF469747CEB3617F263C /* Widgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F986F04BADF6749CF552F1FC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B24FCF4BB60F106AEB2222AE /* DashmadeKit in Frameworks */,
+				33AEBED9C4277B6F3599AF38 /* DashmadeUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		33B991B66BA4F0A35BFA83BE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A24F9FCC2EF29ECE689E6A2 /* DashmadeKit in Frameworks */,
+				DB55E6B9688620C63B867CFA /* DashmadeUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E19F47F21CD9716BA8BC209B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2EDB872794F9541085E4E082 /* DashmadeKit in Frameworks */,
+				51A2E9C101AAC80D4B5DDBC5 /* DashmadeUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E616E1A2C46B98E257CB4321 = {
+			isa = PBXGroup;
+			children = (
+				EEF96A40C3FE742AE8008066 /* DashmadeApp */,
+				B103DF469747CEB3617F263C /* Widgets */,
+				B08664BF0E0F5341E49C11B4 /* DashmadeTests */,
+				72C6F8F8F029C193026A40E8 /* Config */,
+				FFF4EB00802E7C4F19833D32 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		72C6F8F8F029C193026A40E8 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				BF15152D59EB69954610A4EE /* Dashmade.xcconfig */,
+				6CFAA0FEAE0566B7CD3FBDB5 /* DashmadeApp-Info.plist */,
+				FD024D4C347498BFD38183B9 /* Widgets-Info.plist */,
+				357B7D3F52A8933C2A31DD8E /* DashmadeApp-meteo-OUI.entitlements */,
+				C15894E2F926A715FCD4C30A /* DashmadeApp-meteo-NON.entitlements */,
+				0B65FF76A9626E6652FACEAD /* Widgets-meteo-OUI.entitlements */,
+				EDD4E5ED6CD367B0CD7B2A18 /* Widgets-meteo-NON.entitlements */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		FFF4EB00802E7C4F19833D32 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA6F5BA3534C2939AB8E105B /* DashmadeApp.app */,
+				2A6C1E939E740DA700A5169D /* DashmadeWidgets.appex */,
+				7241C330546AE2D54CBCB870 /* DashmadeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7F3434ADAB81C58EB5C764C5 /* DashmadeApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8DA78EEF61E2CAC9529BF3CE /* Build configuration list for PBXNativeTarget "DashmadeApp" */;
+			buildPhases = (
+				D0B37BCAD62E235E4F8A3D8A /* Sources */,
+				F986F04BADF6749CF552F1FC /* Frameworks */,
+				EC650519240B90F1E8201431 /* Resources */,
+				087B01BF3082FA39B8B5D5ED /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				025B38727945B6981EA77EEC /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EEF96A40C3FE742AE8008066 /* DashmadeApp */,
+			);
+			name = DashmadeApp;
+			packageProductDependencies = (
+				1A59F3392A2F628DF3E3199E /* DashmadeKit */,
+				8B4D8C9016D75CF2F6664BE0 /* DashmadeUI */,
+			);
+			productName = DashmadeApp;
+			productReference = AA6F5BA3534C2939AB8E105B /* DashmadeApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F79FDC255F01F8A3A27DC76C /* DashmadeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7AF24EEC1397D7E58BAF84A3 /* Build configuration list for PBXNativeTarget "DashmadeTests" */;
+			buildPhases = (
+				55BB68C245CB49C053BDD5DD /* Sources */,
+				E19F47F21CD9716BA8BC209B /* Frameworks */,
+				8CC39F175751C28A81156928 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B08664BF0E0F5341E49C11B4 /* DashmadeTests */,
+			);
+			name = DashmadeTests;
+			packageProductDependencies = (
+				36FD31C8D07E36050EC0B59E /* DashmadeKit */,
+				F149609165479E8545602669 /* DashmadeUI */,
+			);
+			productName = DashmadeTests;
+			productReference = 7241C330546AE2D54CBCB870 /* DashmadeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F7AA9F96DD221DB4BB0CD860 /* DashmadeWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EFB809C8BF3732AB7786C2C8 /* Build configuration list for PBXNativeTarget "DashmadeWidgets" */;
+			buildPhases = (
+				FB24E834122252B3CC6A6B42 /* Sources */,
+				33B991B66BA4F0A35BFA83BE /* Frameworks */,
+				D8DC16119CF590A9A815B46E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B103DF469747CEB3617F263C /* Widgets */,
+			);
+			name = DashmadeWidgets;
+			packageProductDependencies = (
+				CC7ED1CE9E525F0EC4D2A5D5 /* DashmadeKit */,
+				A8276AE3285E07D41A306D74 /* DashmadeUI */,
+			);
+			productName = DashmadeWidgets;
+			productReference = 2A6C1E939E740DA700A5169D /* DashmadeWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A0DA5929508B1DB019C7261A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					7F3434ADAB81C58EB5C764C5 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					F79FDC255F01F8A3A27DC76C = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					F7AA9F96DD221DB4BB0CD860 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = 7F10F8C43585A799EFB47F92 /* Build configuration list for PBXProject "Dashmade" */;
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				fr,
+				Base,
+			);
+			mainGroup = E616E1A2C46B98E257CB4321;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				099FDE95161BA9F552F41420 /* XCLocalSwiftPackageReference "DashmadeKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FFF4EB00802E7C4F19833D32 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7F3434ADAB81C58EB5C764C5 /* DashmadeApp */,
+				F7AA9F96DD221DB4BB0CD860 /* DashmadeWidgets */,
+				F79FDC255F01F8A3A27DC76C /* DashmadeTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EC650519240B90F1E8201431 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8CC39F175751C28A81156928 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8DC16119CF590A9A815B46E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D0B37BCAD62E235E4F8A3D8A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		55BB68C245CB49C053BDD5DD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB24E834122252B3CC6A6B42 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		025B38727945B6981EA77EEC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7AA9F96DD221DB4BB0CD860 /* DashmadeWidgets */;
+			targetProxy = 19AE1219BDACD3B14C29B54F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D4D8068C1A712C142A3773AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BF15152D59EB69954610A4EE /* Dashmade.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		DBBE9B3643F88478D57ED1B2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BF15152D59EB69954610A4EE /* Dashmade.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F31204F75516D914A596C4A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Config/DashmadeApp-meteo-$(DASHMADE_METEO).entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/DashmadeApp-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = DASHMADE;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DASHMADE_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		86F79F879E5DEAED452DFE82 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Config/DashmadeApp-meteo-$(DASHMADE_METEO).entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/DashmadeApp-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = DASHMADE;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DASHMADE_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		7982D231C9973303319E86D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "Config/Widgets-meteo-$(DASHMADE_METEO).entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Widgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = DASHMADE;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DASHMADE_WIDGETS_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		44297CD1717C6403B03163EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "Config/Widgets-meteo-$(DASHMADE_METEO).entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Widgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = DASHMADE;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DASHMADE_WIDGETS_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		3729E3B2829DD086CB42E079 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DASHMADE_BUNDLE_ID).tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Debug;
+		};
+		3AE03F4D3309D3824BA92B29 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DASHMADE_BUNDLE_ID).tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7F10F8C43585A799EFB47F92 /* Build configuration list for PBXProject "Dashmade" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4D8068C1A712C142A3773AC /* Debug */,
+				DBBE9B3643F88478D57ED1B2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8DA78EEF61E2CAC9529BF3CE /* Build configuration list for PBXNativeTarget "DashmadeApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F31204F75516D914A596C4A4 /* Debug */,
+				86F79F879E5DEAED452DFE82 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EFB809C8BF3732AB7786C2C8 /* Build configuration list for PBXNativeTarget "DashmadeWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7982D231C9973303319E86D7 /* Debug */,
+				44297CD1717C6403B03163EB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7AF24EEC1397D7E58BAF84A3 /* Build configuration list for PBXNativeTarget "DashmadeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3729E3B2829DD086CB42E079 /* Debug */,
+				3AE03F4D3309D3824BA92B29 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		099FDE95161BA9F552F41420 /* XCLocalSwiftPackageReference "DashmadeKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = DashmadeKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1A59F3392A2F628DF3E3199E /* DashmadeKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DashmadeKit;
+		};
+		36FD31C8D07E36050EC0B59E /* DashmadeKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DashmadeKit;
+		};
+		8B4D8C9016D75CF2F6664BE0 /* DashmadeUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DashmadeUI;
+		};
+		A8276AE3285E07D41A306D74 /* DashmadeUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DashmadeUI;
+		};
+		CC7ED1CE9E525F0EC4D2A5D5 /* DashmadeKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DashmadeKit;
+		};
+		F149609165479E8545602669 /* DashmadeUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DashmadeUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A0DA5929508B1DB019C7261A /* Project object */;
+}

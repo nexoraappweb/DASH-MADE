@@ -1,0 +1,20 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// DASHMADE — réglages à adapter avant de compiler (voir docs/INSTALLATION-IPHONE.md)
+// ─────────────────────────────────────────────────────────────────────────────
+
+// 1. Identifiant unique de l'app. Remplacez par un identifiant à vous,
+//    par exemple com.votrenom.dashmade (lettres, chiffres, points, tirets).
+DASHMADE_BUNDLE_ID = fr.dashmade.app
+
+// 2. Votre équipe Apple (Xcode > Settings > Accounts). Peut aussi être choisie
+//    dans l'onglet « Signing & Capabilities » de chaque cible.
+DEVELOPMENT_TEAM =
+
+// 3. Météo Apple (WeatherKit) : OUI exige l'Apple Developer Program (payant).
+//    Avec un compte Apple gratuit, mettez NON : l'app fonctionne, le widget Météo
+//    affiche alors un état « Météo indisponible » (jamais de valeur inventée).
+DASHMADE_METEO = OUI
+
+// Dérivés (ne pas modifier sauf besoin) :
+DASHMADE_APP_GROUP = group.$(DASHMADE_BUNDLE_ID)
+DASHMADE_WIDGETS_BUNDLE_ID = $(DASHMADE_BUNDLE_ID).widgets
