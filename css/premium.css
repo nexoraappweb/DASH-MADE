@@ -1,0 +1,36 @@
+/* Dashmade : finition premium (survol, retour tactile, apparitions). transform/opacity uniquement, aucune bibliothèque. */
+h1,h2,.sub{text-wrap:balance}body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.btn,.shoplink,.pdp-sw button,.pdp-dots button{transition:transform .22s cubic-bezier(.2,.8,.2,1),filter .25s,box-shadow .25s}
+.btn:active,.shoplink:active{transform:scale(.97)}.pdp-sw button:active{transform:scale(.88)}
+.pdp-sw button[aria-pressed=true]{transform:scale(1.14)}
+.pdp-img img,.pdp-img svg{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+@media (hover:hover){.btn:not(.pulse):hover{transform:translateY(-2px);filter:brightness(1.05) saturate(1.08)}.shoplink:hover{filter:brightness(1.15)}.pdp-img:hover img,.pdp-img:hover svg{transform:scale(1.04)}.od-eq:hover{transform:translateY(-2px)}.od-c:hover{border-color:rgba(255,255,255,.5)}}
+#shopBuy.added{animation:dmAdded .5s cubic-bezier(.2,.9,.3,1.3)}@keyframes dmAdded{35%{transform:scale(1.045)}}
+.od-eq,.od-rc li{animation:dmIn .45s cubic-bezier(.2,.8,.2,1) both}.od-eq:nth-child(2),.od-rc li:nth-child(2){animation-delay:.06s}.od-eq:nth-child(3),.od-rc li:nth-child(3){animation-delay:.12s}.od-eq:nth-child(n+4),.od-rc li:nth-child(n+4){animation-delay:.18s}
+@keyframes dmIn{from{opacity:0;transform:translateY(10px)}}
+.od-eq{transition:transform .25s cubic-bezier(.2,.8,.2,1),border-color .2s,box-shadow .2s}
+.od-l{border:0;background:none;color:var(--lime,#b8f02a);font:700 14px var(--f-body,inherit);padding:8px 0;margin:-6px 0 8px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.od-tl ol{list-style:none;margin:10px 0 12px;padding:0}.od-tl ol li{position:relative;display:flex;align-items:center;gap:12px;padding:0 0 18px;opacity:.55;border:0}
+.od-tl ol li:last-child{padding-bottom:0}.od-tl ol li::after{content:"";position:absolute;left:8px;top:18px;bottom:2px;width:2px;background:rgba(255,255,255,.2)}.od-tl ol li:last-child::after{display:none}
+.od-tl ol i{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid rgba(255,255,255,.4);background:#0a1038;position:relative;z-index:1}
+.od-tl ol li.ok,.od-tl ol li.now{opacity:1}.od-tl ol li.ok i{background:var(--lime,#b8f02a);border-color:var(--lime,#b8f02a)}.od-tl ol li.ok::after{background:var(--lime,#b8f02a)}
+.od-tl ol li.now i{border-color:var(--lime,#b8f02a);animation:dmRing 1.8s ease-out infinite}@keyframes dmRing{0%{box-shadow:0 0 0 0 rgba(184,240,42,.55)}100%{box-shadow:0 0 0 12px rgba(184,240,42,0)}}
+.od-tl>ul{list-style:none;margin:10px 0 0;padding:0;font-size:13px;opacity:.85}
+.od-adm details{width:100%}.od-adm summary{cursor:pointer;display:grid;gap:2px}.od-adm summary small{opacity:.7}.od-adm label{display:grid;gap:4px;margin-top:8px}.od-adm select,.od-adm input{min-height:42px}
+@media (prefers-reduced-motion:reduce){.od-eq,.od-rc li,#shopBuy.added,.od-tl ol li.now i{animation:none}.btn,.shoplink,.od-eq,.pdp-img img,.pdp-img svg{transition:none}}
+
+.od-tl ol small{display:block;opacity:.7;font-size:12px;margin-top:2px}.od-pk{margin:14px 0 0;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.07)}.od-pk p{margin:6px 0 0;font-size:13px}.od-pk code{font-size:12px}
+a.od-go{display:block;text-align:center;text-decoration:none;margin-top:10px}
+/* Panier : urgence réelle (compte à rebours), total animé, confettis, preuve sociale réelle */
+@keyframes dmPulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.6)}70%{box-shadow:0 0 0 8px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+.od-urg{display:flex;align-items:center;gap:10px;padding:10px 14px;margin:0 0 12px;border-radius:14px;background:linear-gradient(90deg,#ff7a1a,#e8283a);color:#fff;font-weight:700;font-size:13px}.od-urg i{flex:none;width:10px;height:10px;border-radius:50%;background:#fff;animation:dmPulse 1.2s infinite}.od-urg b{font-variant-numeric:tabular-nums}
+#odTot.bump{display:inline-block;animation:dmBump .45s cubic-bezier(.2,.9,.3,1.5)}@keyframes dmBump{40%{transform:scale(1.18)}}
+.od-f .od-go:not(:disabled){animation:dmGlow 2.6s ease-in-out infinite}@keyframes dmGlow{50%{box-shadow:0 0 0 6px rgba(184,240,42,.22)}}
+.od-eq.on{outline:2px solid var(--lime,#b8f02a);animation:dmIn .45s cubic-bezier(.2,.8,.2,1) both,dmPop .4s .1s cubic-bezier(.2,.9,.3,1.4)}@keyframes dmPop{40%{transform:scale(1.025)}}
+.od-cf{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9999}.od-cf i{position:absolute;top:-16px;width:8px;height:14px;border-radius:2px;animation:dmFall 2s ease-in forwards}@keyframes dmFall{to{transform:translate(var(--dx),105vh) rotate(var(--r))}}
+#dmLive{position:fixed;left:50%;top:calc(10px + env(safe-area-inset-top,0px));z-index:9998;max-width:calc(100vw - 24px);display:flex;align-items:center;gap:8px;padding:7px 8px 7px 12px;border-radius:999px;background:rgba(10,16,56,.94);color:#fff;font-size:12.5px;border:1px solid rgba(255,255,255,.18);box-shadow:0 6px 20px rgba(0,0,0,.35);opacity:0;transform:translate(-50%,-14px);transition:opacity .4s,transform .4s;pointer-events:none}
+#dmLive.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}#dmLive i{flex:none;width:8px;height:8px;border-radius:50%;background:#3ddc5a;animation:dmPulse 1.6s infinite}#dmLive span{display:inline-block;transition:opacity .3s,transform .3s}#dmLive span.sw{opacity:0;transform:translateY(6px)}#dmLive button{background:none;border:0;color:inherit;opacity:.6;font-size:13px;padding:2px 6px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.od-urg i,#odTot.bump,.od-f .od-go,.od-eq.on,#dmLive,#dmLive span,#dmLive i{animation:none;transition:none}.od-cf{display:none}}
+.od-rc dl .tot{position:relative}.od-dl{position:absolute;right:0;top:-8px;font-size:13px;font-weight:700;color:var(--lime,#b8f02a);pointer-events:none;animation:dmFloat 1s ease-out forwards}@keyframes dmFloat{from{opacity:0;transform:translateY(6px)}20%{opacity:1}to{opacity:0;transform:translateY(-22px)}}
+.pdp-more h4{margin:18px 0 6px;font-size:1.05rem}.pdp-more ul{padding-left:1.1rem}.pdp-more dl div{display:grid;grid-template-columns:1fr 2fr;gap:10px;padding:7px 0;border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent)}.pdp-more dt{opacity:.75}.pdp-more dd{margin:0}.pdp-more details{border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent);padding:9px 0}.pdp-more summary{cursor:pointer;font-weight:700}
+@media (prefers-reduced-motion:reduce){.od-dl{display:none}}

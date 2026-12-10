@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nexoraappweb.github.io/sitemap.xml
